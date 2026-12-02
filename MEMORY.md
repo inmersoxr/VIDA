@@ -19,4 +19,14 @@ GitHub es la fuente de verdad. Leer esta memoria y último snapshot al retomar. 
 01.05 La formación planetaria
 01.06 Los ingredientes de la vida
 
-Estos son los seis beats originales del acto 01. No sustituir, reordenar ni renombrar sin autorización explícita. Los seis actos y 30 minutos se mantienen. Beats restantes y tiempos individuales pendientes. Consultar 01_Preproduccion/VIDA_Arquitectura_002.md. Próximo paso: desarrollar acto 01. Considerar narración en vivo y control manual en producción; no desviar preproducción.
+Estos son los seis beats originales del acto 01. No sustituir, reordenar ni renombrar sin autorización explícita. Los seis actos y 30 minutos se mantienen. Beats de actos 03–06 y tiempos individuales pendientes. Consultar 01_Preproduccion/VIDA_Arquitectura_002.md. Próximo paso: definir beats del acto 03. Considerar narración en vivo y control manual en producción; no desviar preproducción.
+
+## Acto 02 — El despertar de la materia
+02.01 Un planeta primitivo
+02.02 El laboratorio de la naturaleza
+02.03 La organización espontánea
+02.04 La aparición de la información
+02.05 Las primeras protocélulas
+02.06 La materia comienza a evolucionar
+
+Aprobado. Progresión conceptual, no cronología demostrada de abiogénesis. Continuidad: materia cósmica → química terrestre → biología microscópica → diversificación en acto 03.
