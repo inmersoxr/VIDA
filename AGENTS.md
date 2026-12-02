@@ -5,3 +5,13 @@ Antes de proponer o desarrollar beats, leer 01_Preproduccion/VIDA_Arquitectura_0
 
 ## Principio transversal aprobado — narrativa espacial fulldome
 Aplicable a los seis actos, no solo al acto 03. Concebir la narrativa para todo el hemisferio inmersivo, alternando universo visual continuo y fragmentación dinámica en tres, cuatro o más regiones/vistas simultáneas, sin limitarse a pantallas rectangulares. Utilizar simultaneidad, comparación, causalidad, escalas y perspectivas paralelas como mecanismos pedagógicos y cinematográficos. Las regiones pueden fusionarse, separarse y cambiar de posición. Diseño sonoro y composición orientan la atención sin exigir observar todo simultáneamente. Distribuciones específicas por beat pendientes de diseño; no modificar beats aprobados.
+
+## Metodología cinematográfica aprobada — v0.10
+
+- Un solo documental, un solo guion continuo de 30 minutos, seis actos de cinco minutos.
+- Actos: grandes movimientos narrativos. Beats: mapa de los 36 contenidos científicos y conceptuales obligatorios. Escenas: unidades de ejecución cinematográfica.
+- Desarrollar la escaleta y el guion escena por escena, no beat por beat. Una escena puede cubrir varios beats y un beat puede abarcar varias escenas. No imponer 36 escenas, 36 guiones, ni 50 segundos por beat; ese promedio es únicamente aritmético.
+- Investigar y validar la ciencia conforme se construyen las escenas; integrar narración, imagen, música, sonido, montaje espacial y duración. Verificar cobertura de los beats aprobados sin convertirlos en divisiones perceptibles.
+- Referencia interna Melodysheep: narración escasa y estratégica; permitir frases, preguntas, palabras, datos, silencios o secuencias exclusivamente visuales y musicales cuando comuniquen el contenido. Sin cuota de palabras ni obligación de voz por beat.
+- Próximo entregable: Documento 003 — Escaleta cinematográfica de VIDA, comenzar por Acto 01 como composición continua de cinco minutos. Número de escenas y tiempos individuales abiertos. Prólogo y pregunta inicial pendientes de aprobación.
+- Esta metodología sustituye cualquier instrucción anterior de investigación o escritura individual por beat. Los seis actos, 36 beats, sus títulos, orden conceptual y pregunta final aprobada permanecen intactos.
