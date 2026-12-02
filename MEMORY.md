@@ -26,7 +26,7 @@ Estos son los seis beats originales del acto 01. No sustituir, reordenar ni reno
 02.02 El laboratorio de la naturaleza
 02.03 La organización espontánea
 02.04 La aparición de la información
-02.05 Las primeras protocélulas
-02.06 La materia comienza a evolucionar
+02.05 El nacimiento de la vida
+02.06 De células a organismos
 
-Aprobado. Progresión conceptual, no cronología demostrada de abiogénesis. Continuidad: materia cósmica → química terrestre → biología microscópica → diversificación en acto 03.
+Revisión aprobada v0.4. Beat 02.05 integra protocélulas, reproducción e inicio de evolución biológica. Beat 02.06 integra evolución celular, simbiosis y aparición de multicelularidad, con salida cinematográfica hacia organismos visibles. Progresión conceptual, no cronología demostrada de abiogénesis. Identidad visual: acto 01 cósmico; acto 02 microscópico (de química a multicelularidad); acto 03 macroscópico (de primeros organismos complejos a biodiversidad contemporánea). El acto 03 no repetirá el desarrollo microscópico. Duraciones individuales pendientes.
