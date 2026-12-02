@@ -28,3 +28,6 @@
 
 ## 2026-12-02 — v0.7
 - Aprobados los seis beats del acto 04 y su dirección creativa. Fragmentación fulldome opcional. Actos 01–03 intactos.
+
+## 2026-12-02 — v0.8
+- Aprobados los seis beats del acto 05, identidad cinematográfica y pregunta exacta de transición al acto 06. Actos 01–04 intactos.
