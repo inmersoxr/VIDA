@@ -9,3 +9,7 @@
 - Consolidación de seis beats originales del acto 01 y ratificación de seis actos / 30 minutos.
 - Documento 002 parcial y snapshot v0.2.
 - Regla explícita de no modificar estructuras aprobadas sin autorización.
+
+## 2026-12-02 — v0.3
+- Aprobados seis beats del acto 02; acto 01 intacto.
+- Consolidada continuidad conceptual de los tres primeros actos.
