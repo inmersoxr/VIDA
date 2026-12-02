@@ -13,3 +13,8 @@
 ## 2026-12-02 — v0.3
 - Aprobados seis beats del acto 02; acto 01 intacto.
 - Consolidada continuidad conceptual de los tres primeros actos.
+
+## 2026-12-02 — v0.4
+- Revisión autorizada de beats 02.05 y 02.06: nacimiento de la vida y transición a multicelularidad.
+- Acto 02 absorbe evolución microscópica, simbiosis y multicelularidad; acto 03 comienza a escala macroscópica.
+- Acto 01 intacto. Acto 03 pendiente de aprobación.
