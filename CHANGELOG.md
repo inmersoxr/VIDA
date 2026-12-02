@@ -22,3 +22,6 @@
 ## 2026-12-02 — v0.5
 - Aprobados seis beats del acto 03, evolución ramificada fulldome y conexión con futuro documental humano.
 - Referencias creativas internas ampliadas. Actos 01 y 02 intactos.
+
+## 2026-12-02 — v0.6
+- Narrativa espacial fulldome y fragmentación dinámica simultánea aprobadas como principio transversal de los seis actos. Beats intactos.
