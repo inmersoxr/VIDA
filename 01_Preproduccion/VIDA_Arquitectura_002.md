@@ -1,5 +1,5 @@
 # VIDA — 002 Arquitectura narrativa
-Estado: parcial, estructura aprobada de los actos 01, 02, 03 y 04.
+Estado: parcial, estructura aprobada de los actos 01, 02, 03, 04 y 05.
 Duración oficial: 30 minutos, cinco minutos por acto.
 
 ## Seis actos aprobados
@@ -18,7 +18,7 @@ Duración oficial: 30 minutos, cinco minutos por acto.
 01.05 La formación planetaria
 01.06 Los ingredientes de la vida
 
-Los títulos y el orden son canónicos. Duraciones individuales y desarrollo audiovisual pendientes. Los beats de actos 05–06 no están aprobados. Evitar narración constante; música, imagen y silencio cuentan la historia. Modalidad con narración en vivo y avance manual: idea a considerar en producción, no requisito de implementación cerrado.
+Los títulos y el orden son canónicos. Duraciones individuales y desarrollo audiovisual pendientes. Los beats de acto 06 no están aprobados. Evitar narración constante; música, imagen y silencio cuentan la historia. Modalidad con narración en vivo y avance manual: idea a considerar en producción, no requisito de implementación cerrado.
 
 ## Acto 02 — El despertar de la materia
 02.01 Un planeta primitivo
@@ -38,7 +38,7 @@ Revisión aprobada v0.4. Beat 02.05 integra protocélulas, reproducción e inici
 03.05 La vida se reinventa — Linajes supervivientes se diversifican hasta la biodiversidad contemporánea.
 03.06 Una pequeña rama llamada humanidad — Linaje humano hasta el presente; retroceso visual para revelar su dimensión en el árbol de la vida; analogía de 24 horas (aprox. 7 segundos de Homo sapiens, estimaciones por validar).
 
-Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: definir beats del acto 05.
+Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: definir beats del acto 06.
 
 ## Principio transversal aprobado — narrativa espacial fulldome
 Aplicable a los seis actos, no solo al acto 03. Concebir la narrativa para todo el hemisferio inmersivo, alternando universo visual continuo y fragmentación dinámica en tres, cuatro o más regiones/vistas simultáneas, sin limitarse a pantallas rectangulares. Utilizar simultaneidad, comparación, causalidad, escalas y perspectivas paralelas como mecanismos pedagógicos y cinematográficos. Las regiones pueden fusionarse, separarse y cambiar de posición. Diseño sonoro y composición orientan la atención sin exigir observar todo simultáneamente. Distribuciones específicas por beat pendientes de diseño; no modificar beats aprobados.
@@ -53,3 +53,15 @@ Aplicable a los seis actos, no solo al acto 03. Concebir la narrativa para todo 
 
 Identidad: exploratoria y espacial; referencia creativa principal LIFE BEYOND II: The Museum of Alien Life, sin copiar criaturas ni secuencias. Diseñar organismos desde condiciones planetarias, posibilidades biológicas, comportamiento y ecosistema. Distinguir evidencia, hipótesis y especulación; ninguna vida extraterrestre confirmada. Diferenciar 04.03 (anatomía y fuerzas físicas) de 04.05 (ecosistemas atmosféricos completos). Validación científica y tiempos individuales pendientes. Acto 05 reservado a vida sintética/no biológica; acto 06 aborda búsqueda de vida en general, con Fermi como componente, beats aún pendientes.
 Principio fulldome aclarado: fragmentación espacial opcional, solo cuando aporte valor; alternar con escenas completas envolventes. No imponer divisiones permanentes.
+
+## Acto 05 — Más allá de la biología (aprobado v0.8)
+05.01 ¿Qué significa estar vivo? — Metabolismo, reproducción, adaptación, autonomía, información y evolución; cuestionar si la vida requiere un sustrato orgánico.
+05.02 La vida crea vida — Humanidad como especie capaz de intervenir deliberadamente en mecanismos de vida; ingeniería genética, biología sintética e IA como puntos de partida reales.
+05.03 La evolución diseñada — Futuros hipotéticos a cien, mil o diez mil años; entidades que modifican su arquitectura, autorreplicación y mecanismos evolutivos alternativos.
+05.04 Liberarse de la biología — Entidades hipotéticas con necesidades distintas de las biológicas; ambientes extremos, reparación, latencia prolongada y viajes interestelares; ventajas contextuales, no superioridad universal.
+05.05 Otras formas de existir — Inteligencias distribuidas, entidades sin cuerpo individual, híbridos, redes autónomas e identidad extendida.
+05.06 La vida después de nosotros — Futuros de coexistencia, fusión o desaparición humana; posibles descendientes artificiales que continúen reproduciéndose, adaptándose y evolucionando.
+
+Identidad cinematográfica: transición de sustratos orgánicos a sintéticos, evitar reducir el acto a robots humanoides. Conexión con acto 02 mediante aparición y transmisión de información; información sola no equivale a vida. IA actual no presentada como vida confirmada. Escenarios posbiológicos especulativos, distinguirlos de tecnologías existentes. Duraciones y validación científica pendientes.
+
+Transición aprobada al acto 06, conservar pregunta exacta: «Si la vida puede transformarse hasta resultar irreconocible para nosotros, ¿estamos buscando correctamente la vida en el universo?» Aquí comienza el sexto acto.
