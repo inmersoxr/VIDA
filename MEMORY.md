@@ -19,7 +19,7 @@ GitHub es la fuente de verdad. Leer esta memoria y último snapshot al retomar. 
 01.05 La formación planetaria
 01.06 Los ingredientes de la vida
 
-Estos son los seis beats originales del acto 01. No sustituir, reordenar ni renombrar sin autorización explícita. Los seis actos y 30 minutos se mantienen. Beats de actos 04–06 y tiempos individuales pendientes. Consultar 01_Preproduccion/VIDA_Arquitectura_002.md. Próximo paso: definir beats del acto 04. Considerar narración en vivo y control manual en producción; no desviar preproducción.
+Estos son los seis beats originales del acto 01. No sustituir, reordenar ni renombrar sin autorización explícita. Los seis actos y 30 minutos se mantienen. Beats de actos 05–06 y tiempos individuales pendientes. Consultar 01_Preproduccion/VIDA_Arquitectura_002.md. Próximo paso: definir beats del acto 05. Considerar narración en vivo y control manual en producción; no desviar preproducción.
 
 ## Acto 02 — El despertar de la materia
 02.01 Un planeta primitivo
@@ -39,7 +39,18 @@ Revisión aprobada v0.4. Beat 02.05 integra protocélulas, reproducción e inici
 03.05 La vida se reinventa — Linajes supervivientes se diversifican hasta la biodiversidad contemporánea.
 03.06 Una pequeña rama llamada humanidad — Linaje humano hasta el presente; retroceso visual para revelar su dimensión en el árbol de la vida; analogía de 24 horas (aprox. 7 segundos de Homo sapiens, estimaciones por validar).
 
-Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: definir beats del acto 04.
+Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: definir beats del acto 05.
 
 ## Principio transversal aprobado — narrativa espacial fulldome
 Aplicable a los seis actos, no solo al acto 03. Concebir la narrativa para todo el hemisferio inmersivo, alternando universo visual continuo y fragmentación dinámica en tres, cuatro o más regiones/vistas simultáneas, sin limitarse a pantallas rectangulares. Utilizar simultaneidad, comparación, causalidad, escalas y perspectivas paralelas como mecanismos pedagógicos y cinematográficos. Las regiones pueden fusionarse, separarse y cambiar de posición. Diseño sonoro y composición orientan la atención sin exigir observar todo simultáneamente. Distribuciones específicas por beat pendientes de diseño; no modificar beats aprobados.
+
+## Acto 04 — La vida que no conocemos (aprobado v0.7)
+04.01 Otros mundos, otras posibilidades — Abandonamos la Tierra; diversidad planetaria y posibles soluciones evolutivas según condiciones ambientales.
+04.02 Los colores de la vida — Espectros estelares, pigmentos fotosintéticos y biosferas hipotéticas.
+04.03 La gravedad esculpe la vida — Gravedad y densidad atmosférica condicionan anatomía, tamaño y locomoción.
+04.04 Océanos de lo desconocido — Océanos subterráneos, mares de hidrocarburos, ambientes sin luz solar y posibles metabolismos alternativos.
+04.05 La vida sin suelo — Ecosistemas atmosféricos hipotéticos, organismos flotantes, depredadores aéreos y ciclos vitales suspendidos.
+04.06 Más allá de la vida conocida — Límites de la bioquímica, solventes alternativos y estructuras moleculares desconocidas; transición hacia la pregunta de si la biología es el único sustrato posible de vida.
+
+Identidad: exploratoria y espacial; referencia creativa principal LIFE BEYOND II: The Museum of Alien Life, sin copiar criaturas ni secuencias. Diseñar organismos desde condiciones planetarias, posibilidades biológicas, comportamiento y ecosistema. Distinguir evidencia, hipótesis y especulación; ninguna vida extraterrestre confirmada. Diferenciar 04.03 (anatomía y fuerzas físicas) de 04.05 (ecosistemas atmosféricos completos). Validación científica y tiempos individuales pendientes. Acto 05 reservado a vida sintética/no biológica; acto 06 aborda búsqueda de vida en general, con Fermi como componente, beats aún pendientes.
+Principio fulldome aclarado: fragmentación espacial opcional, solo cuando aporte valor; alternar con escenas completas envolventes. No imponer divisiones permanentes.
