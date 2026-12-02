@@ -1,0 +1,2 @@
+# Instrucciones para agentes
+Leer MEMORY.md, CHANGELOG.md y último snapshot antes de trabajar. GitHub es fuente canónica. Preservar decisiones aprobadas; distinguir propuestas de hechos. Verificar fuentes científicas y derechos. Al finalizar un hito actualizar memoria, changelog y crear snapshot nuevo. No sobrescribir snapshots históricos. No publicar secretos ni materiales confidenciales: repositorio público.
