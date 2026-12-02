@@ -34,3 +34,6 @@
 
 ## 2026-12-02 — v0.9
 - Aprobados los seis beats del acto 06 y pregunta final. Arquitectura completa: 36 beats, seis actos, 30 minutos. Actos 01–05 intactos.
+
+## 2026-12-02 — v0.10
+- Metodología aprobada: guion único y escaleta escena por escena; beats como mapa de cobertura, no unidades de escritura ni montaje. Narración mínima y flexible. Arquitectura intacta.
