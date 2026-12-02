@@ -77,4 +77,14 @@ Transición aprobada al acto 06, conservar pregunta exacta: «Si la vida puede t
 
 Identidad: regreso de la especulación a la realidad científica; ausencia de evidencia confirmada de vida extraterrestre. Fermi como componente relativo a civilizaciones tecnológicas, no eje exclusivo. Cierre contemplativo: cámara se aleja de la Tierra, música se desvanece, inmensidad cósmica; cerrar con pregunta abierta, no respuesta. Pregunta final aprobada: «¿Es la vida una consecuencia natural de la existencia del universo o su más extraordinaria excepción?»
 
-Arquitectura narrativa completa: seis actos, 36 beats aprobados, 30 minutos (cinco por acto). Actos 01–05 intactos. Próxima fase: investigación científica detallada y desarrollo individual de beats, tiempos y guion; no alterar títulos u orden sin aprobación explícita.
+Arquitectura narrativa completa: seis actos, 36 beats aprobados, 30 minutos (cinco por acto). Actos 01–05 intactos. Próxima fase: escaleta cinematográfica escena por escena, con investigación integrada; no alterar títulos u orden sin aprobación explícita.
+
+## Metodología cinematográfica aprobada — v0.10
+
+- Un solo documental, un solo guion continuo de 30 minutos, seis actos de cinco minutos.
+- Actos: grandes movimientos narrativos. Beats: mapa de los 36 contenidos científicos y conceptuales obligatorios. Escenas: unidades de ejecución cinematográfica.
+- Desarrollar la escaleta y el guion escena por escena, no beat por beat. Una escena puede cubrir varios beats y un beat puede abarcar varias escenas. No imponer 36 escenas, 36 guiones, ni 50 segundos por beat; ese promedio es únicamente aritmético.
+- Investigar y validar la ciencia conforme se construyen las escenas; integrar narración, imagen, música, sonido, montaje espacial y duración. Verificar cobertura de los beats aprobados sin convertirlos en divisiones perceptibles.
+- Referencia interna Melodysheep: narración escasa y estratégica; permitir frases, preguntas, palabras, datos, silencios o secuencias exclusivamente visuales y musicales cuando comuniquen el contenido. Sin cuota de palabras ni obligación de voz por beat.
+- Próximo entregable: Documento 003 — Escaleta cinematográfica de VIDA, comenzar por Acto 01 como composición continua de cinco minutos. Número de escenas y tiempos individuales abiertos. Prólogo y pregunta inicial pendientes de aprobación.
+- Esta metodología sustituye cualquier instrucción anterior de investigación o escritura individual por beat. Los seis actos, 36 beats, sus títulos, orden conceptual y pregunta final aprobada permanecen intactos.
