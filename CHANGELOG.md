@@ -37,3 +37,6 @@
 
 ## 2026-12-02 — v0.10
 - Metodología aprobada: guion único y escaleta escena por escena; beats como mapa de cobertura, no unidades de escritura ni montaje. Narración mínima y flexible. Arquitectura intacta.
+
+## Metodología vigente — v0.11
+Investigación científica previa de los 36 beats, por actos, seguida de curaduría científica, escaleta escena por escena, guion continuo y dirección artística/técnica. Sustituye expresamente la investigación simultánea con escenas de v0.10; se mantienen beats como mapa de cobertura, no escenas ni guiones independientes. Sin restricciones temporales durante investigación. Primera revisión acto 01 registrada en 01_Preproduccion/VIDA_Investigacion_003_Acto_01.md; faltan actos 02–06 y validación especializada. Prólogo pendiente. Arquitectura intacta.
