@@ -18,3 +18,7 @@
 - Revisión autorizada de beats 02.05 y 02.06: nacimiento de la vida y transición a multicelularidad.
 - Acto 02 absorbe evolución microscópica, simbiosis y multicelularidad; acto 03 comienza a escala macroscópica.
 - Acto 01 intacto. Acto 03 pendiente de aprobación.
+
+## 2026-12-02 — v0.5
+- Aprobados seis beats del acto 03, evolución ramificada fulldome y conexión con futuro documental humano.
+- Referencias creativas internas ampliadas. Actos 01 y 02 intactos.
