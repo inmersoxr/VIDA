@@ -10,3 +10,13 @@ Preproducción. Sinopsis, estructura e investigación preliminar desarrolladas. 
 Profundizar fuentes originales y desarrollar escaleta cinematográfica de 300 segundos por acto, luego guiones y storyboard.
 ## Protocolo
 GitHub es la fuente de verdad. Leer esta memoria y último snapshot al retomar. Registrar decisiones aprobadas, separar propuestas, actualizar changelog y crear snapshot fechado al cerrar cada hito. No asumir que memoria de chat es canónica. No publicar material confidencial sin autorización: repositorio público.
+
+## Arquitectura narrativa aprobada — v0.2
+01.01 El universo primordial
+01.02 El nacimiento de las estrellas
+01.03 La fabricación de los elementos
+01.04 La muerte creadora
+01.05 La formación planetaria
+01.06 Los ingredientes de la vida
+
+Estos son los seis beats originales del acto 01. No sustituir, reordenar ni renombrar sin autorización explícita. Los seis actos y 30 minutos se mantienen. Beats restantes y tiempos individuales pendientes. Consultar 01_Preproduccion/VIDA_Arquitectura_002.md. Próximo paso: desarrollar acto 01. Considerar narración en vivo y control manual en producción; no desviar preproducción.
