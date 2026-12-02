@@ -1,5 +1,5 @@
 # VIDA — 002 Arquitectura narrativa
-Estado: parcial, estructura aprobada de los actos 01, 02, 03, 04 y 05.
+Estado: arquitectura narrativa completa, seis actos aprobados.
 Duración oficial: 30 minutos, cinco minutos por acto.
 
 ## Seis actos aprobados
@@ -18,7 +18,7 @@ Duración oficial: 30 minutos, cinco minutos por acto.
 01.05 La formación planetaria
 01.06 Los ingredientes de la vida
 
-Los títulos y el orden son canónicos. Duraciones individuales y desarrollo audiovisual pendientes. Los beats de acto 06 no están aprobados. Evitar narración constante; música, imagen y silencio cuentan la historia. Modalidad con narración en vivo y avance manual: idea a considerar en producción, no requisito de implementación cerrado.
+Los títulos y el orden son canónicos. Duraciones individuales y desarrollo audiovisual pendientes. Los 36 beats están aprobados. Evitar narración constante; música, imagen y silencio cuentan la historia. Modalidad con narración en vivo y avance manual: idea a considerar en producción, no requisito de implementación cerrado.
 
 ## Acto 02 — El despertar de la materia
 02.01 Un planeta primitivo
@@ -38,7 +38,7 @@ Revisión aprobada v0.4. Beat 02.05 integra protocélulas, reproducción e inici
 03.05 La vida se reinventa — Linajes supervivientes se diversifican hasta la biodiversidad contemporánea.
 03.06 Una pequeña rama llamada humanidad — Linaje humano hasta el presente; retroceso visual para revelar su dimensión en el árbol de la vida; analogía de 24 horas (aprox. 7 segundos de Homo sapiens, estimaciones por validar).
 
-Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: definir beats del acto 06.
+Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: investigación científica y desarrollo individual de beats.
 
 ## Principio transversal aprobado — narrativa espacial fulldome
 Aplicable a los seis actos, no solo al acto 03. Concebir la narrativa para todo el hemisferio inmersivo, alternando universo visual continuo y fragmentación dinámica en tres, cuatro o más regiones/vistas simultáneas, sin limitarse a pantallas rectangulares. Utilizar simultaneidad, comparación, causalidad, escalas y perspectivas paralelas como mecanismos pedagógicos y cinematográficos. Las regiones pueden fusionarse, separarse y cambiar de posición. Diseño sonoro y composición orientan la atención sin exigir observar todo simultáneamente. Distribuciones específicas por beat pendientes de diseño; no modificar beats aprobados.
@@ -65,3 +65,15 @@ Principio fulldome aclarado: fragmentación espacial opcional, solo cuando aport
 Identidad cinematográfica: transición de sustratos orgánicos a sintéticos, evitar reducir el acto a robots humanoides. Conexión con acto 02 mediante aparición y transmisión de información; información sola no equivale a vida. IA actual no presentada como vida confirmada. Escenarios posbiológicos especulativos, distinguirlos de tecnologías existentes. Duraciones y validación científica pendientes.
 
 Transición aprobada al acto 06, conservar pregunta exacta: «Si la vida puede transformarse hasta resultar irreconocible para nosotros, ¿estamos buscando correctamente la vida en el universo?» Aquí comienza el sexto acto.
+
+## Acto 06 — ¿Estamos solos? (aprobado v0.9)
+06.01 Escuchando al universo — Radiotelescopios, exploración planetaria, SETI, análisis atmosférico, biofirmas y tecnofirmas.
+06.02 Un instante en la eternidad — Poco más de cien años de emisiones de radio frente a 13.800 millones de años de historia cósmica; expansión de señales y límites de detectabilidad.
+06.03 Demasiado lejos — Posibles mundos habitados separados por distancias y límites físicos extraordinarios.
+06.04 Nunca coincidimos — Historias planetarias simultáneas en el domo: vida extinguida, emergente o civilizaciones de épocas diferentes.
+06.05 Lo que no sabemos reconocer — Límites de detección y sesgos terrestres ante posibles formas de vida desconocidas, orgánicas o posbiológicas.
+06.06 ¿Y si somos únicos? — Posibilidad de que la vida sea extraordinariamente improbable; regreso a la Tierra, océanos, bosques, organismos y ecosistemas; apreciar la biodiversidad que conocemos sin afirmar que sea única.
+
+Identidad: regreso de la especulación a la realidad científica; ausencia de evidencia confirmada de vida extraterrestre. Fermi como componente relativo a civilizaciones tecnológicas, no eje exclusivo. Cierre contemplativo: cámara se aleja de la Tierra, música se desvanece, inmensidad cósmica; cerrar con pregunta abierta, no respuesta. Pregunta final aprobada: «¿Es la vida una consecuencia natural de la existencia del universo o su más extraordinaria excepción?»
+
+Arquitectura narrativa completa: seis actos, 36 beats aprobados, 30 minutos (cinco por acto). Actos 01–05 intactos. Próxima fase: investigación científica detallada y desarrollo individual de beats, tiempos y guion; no alterar títulos u orden sin aprobación explícita.
