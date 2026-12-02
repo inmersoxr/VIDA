@@ -25,3 +25,6 @@
 
 ## 2026-12-02 — v0.6
 - Narrativa espacial fulldome y fragmentación dinámica simultánea aprobadas como principio transversal de los seis actos. Beats intactos.
+
+## 2026-12-02 — v0.7
+- Aprobados los seis beats del acto 04 y su dirección creativa. Fragmentación fulldome opcional. Actos 01–03 intactos.
