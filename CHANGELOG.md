@@ -31,3 +31,6 @@
 
 ## 2026-12-02 — v0.8
 - Aprobados los seis beats del acto 05, identidad cinematográfica y pregunta exacta de transición al acto 06. Actos 01–04 intactos.
+
+## 2026-12-02 — v0.9
+- Aprobados los seis beats del acto 06 y pregunta final. Arquitectura completa: 36 beats, seis actos, 30 minutos. Actos 01–05 intactos.
