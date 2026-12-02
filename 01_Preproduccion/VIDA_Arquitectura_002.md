@@ -1,5 +1,5 @@
 # VIDA — 002 Arquitectura narrativa
-Estado: parcial, estructura aprobada de los actos 01 y 02.
+Estado: parcial, estructura aprobada de los actos 01, 02 y 03.
 Duración oficial: 30 minutos, cinco minutos por acto.
 
 ## Seis actos aprobados
@@ -18,7 +18,7 @@ Duración oficial: 30 minutos, cinco minutos por acto.
 01.05 La formación planetaria
 01.06 Los ingredientes de la vida
 
-Los títulos y el orden son canónicos. Duraciones individuales y desarrollo audiovisual pendientes. Los beats de actos 03–06 no están aprobados. Evitar narración constante; música, imagen y silencio cuentan la historia. Modalidad con narración en vivo y avance manual: idea a considerar en producción, no requisito de implementación cerrado.
+Los títulos y el orden son canónicos. Duraciones individuales y desarrollo audiovisual pendientes. Los beats de actos 04–06 no están aprobados. Evitar narración constante; música, imagen y silencio cuentan la historia. Modalidad con narración en vivo y avance manual: idea a considerar en producción, no requisito de implementación cerrado.
 
 ## Acto 02 — El despertar de la materia
 02.01 Un planeta primitivo
@@ -29,3 +29,13 @@ Los títulos y el orden son canónicos. Duraciones individuales y desarrollo aud
 02.06 De células a organismos
 
 Revisión aprobada v0.4. Beat 02.05 integra protocélulas, reproducción e inicio de evolución biológica. Beat 02.06 integra evolución celular, simbiosis y aparición de multicelularidad, con salida cinematográfica hacia organismos visibles. Progresión conceptual, no cronología demostrada de abiogénesis. Identidad visual: acto 01 cósmico; acto 02 microscópico (de química a multicelularidad); acto 03 macroscópico (de primeros organismos complejos a biodiversidad contemporánea). El acto 03 no repetirá el desarrollo microscópico. Duraciones individuales pendientes.
+
+## Acto 03 — La gran transformación (aprobado v0.5)
+03.01 El despertar de la diversidad — Emergemos del universo microscópico; primeros organismos complejos se diversifican.
+03.02 Las ramas de la vida — Gran secuencia de transformaciones simultáneas y ramificadas.
+03.03 La conquista de nuevos mundos — Océanos, continentes y aire; ecosistemas alrededor del público.
+03.04 Los mundos desaparecidos — Ecosistemas extintos, dinosaurios y catástrofes planetarias; desaparición de ramas.
+03.05 La vida se reinventa — Linajes supervivientes se diversifican hasta la biodiversidad contemporánea.
+03.06 Una pequeña rama llamada humanidad — Linaje humano hasta el presente; retroceso visual para revelar su dimensión en el árbol de la vida; analogía de 24 horas (aprox. 7 segundos de Homo sapiens, estimaciones por validar).
+
+Dirección cinematográfica aprobada: evolución ramificada simultánea en diferentes regiones del domo, tiempo sincronizado, transformaciones fluidas, plantas, hongos, animales y linajes extintos; espacialidad como mecanismo pedagógico, no decoración. No representar evolución como escalera hacia humanos. Nombres internos, no necesariamente visibles al público. El beat 03.06 conecta conceptualmente con un futuro documental sobre humanidad. Referencias internas: Cosmos (Sagan/Tyson), Melodysheep LIFE BEYOND y documentales de misterios del universo. Referencia de transformación continua: gag evolutivo de Los Simpson, no reproducción literal. Duraciones individuales pendientes. Próximo paso: definir beats del acto 04.
